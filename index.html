@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marinade Crossword</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Menu Screen -->
+    <div id="menuScreen" class="screen active">
+        <div class="background-wrapper">
+            <img src="menu.png" alt="Menu Background" class="background-image">
+            <!-- Clickable areas over existing text on menu.png -->
+            <div id="startBtn" class="menu-clickable-area start-game-area"></div>
+            <div id="twitterBtn" class="menu-clickable-area twitter-area"></div>
+            <div id="siteBtn" class="menu-clickable-area site-area"></div>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="gameScreen" class="screen">
+        <div class="background-wrapper">
+            <img src="game.png" alt="Game Background" class="background-image">
+            <button id="backBtn" class="back-btn">← Back</button>
+            <div class="game-container">
+                <div id="crosswordGrid" class="crossword-grid"></div>
+                <button id="submitBtn" class="submit-btn">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Question Modal -->
+    <div id="questionModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="questionText"></h3>
+            <div id="answerInput" class="answer-input"></div>
+            <button id="doneBtn" class="done-btn">Done</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
